@@ -1,0 +1,72 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f9;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+.profile-card {
+  background: white;
+  padding: 20px;
+  margin: 30px auto;
+  width: 300px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.profile-pic {
+  width: 120px;
+  border-radius: 50%;
+}
+
+h1 {
+  margin: 15px 0;
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  background: black;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+}
+.sections {
+  display: flex;
+  flex-direction: column; /* ✅ force l’empilement vertical */
+  align-items: center;    /* centre les blocs */
+  margin: 20px;
+}
+
+.section {
+  background: white;
+  margin: 10px 0;         /* espace entre les blocs */
+  padding: 15px;
+  width: 90%;             /* largeur adaptée */
+  max-width: 400px;       /* limite pour éviter trop large */
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.follow .social-icons a {
+  margin: 0 5px;
+  font-size: 20px;
+  text-decoration: none;
+}
+
+/* ✅ Responsive design */
+@media (max-width: 600px) {
+  .profile-card {
+    width: 90%;
+  }
+
+  .sections {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .section {
+    width: 90%;
+  }
+}
